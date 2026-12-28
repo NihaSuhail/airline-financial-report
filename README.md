@@ -1,4 +1,4 @@
-# Airline Financial Impact Analysis (2019–2026)
+# Airline Financial Impact Analysis (2024–2026)
 
 How did the pandemic, geopolitical conflicts and fuel price changes affect airline finances? This project explores quarterly data for 25 airlines.
 
@@ -7,7 +7,7 @@ How did the pandemic, geopolitical conflicts and fuel price changes affect airli
 File: `airline_financial_impact__version_1_.csv`
 
 - 725 rows and 20 columns, with one row per airline per quarter
-- 29 quarters, 2019-Q1 to 2026-Q1
+- 29 quarters, 2024-Q1 to 2026-Q1
 - Regions: Middle East, Asia, Europe, North America and Africa
 - Airline types: flag carriers and low-cost carriers
 - No missing values or fully duplicated rows
